@@ -5,16 +5,16 @@
 | **Users** | 
 | `id` | integer | not null, unique |
 | `username` | string | not null, unique, indexed |
-| `password-digest` | string | not null |
-| `e-mail` | email | not null, unique, indexed |
-| `session-token` | string | not null, unique, indexed |
-| `created-at` | date | not null |
-| `last-updated` | date | not null |
+| `password_digest` | string | not null |
+| `e_mail` | email | not null, unique, indexed |
+| `session_token` | string | not null, unique, indexed |
+| `created_at` | date | not null |
+| `last_updated` | date | not null |
 | **Products** |
 | `id` | integer | not null, unique |
 | `name` | string | not null, unique, indexed |
 | `description` | string | |
-| `style-id` | string | not null |
+| `style_id` | string | not null |
 | `colorway` | string | not null |
 | `tags` | string | not null |
 | `date` | date | not null |
@@ -30,17 +30,22 @@
 | **Orders** |
 | `id` | integer | not null, unique |
 | `sale_id` | integer | not null, unique, indexed |
-| `date-shipped-by-seller` | date | allow null |
-| `seller-shipping-number` | string | allow null |
-| `date-received-by-checker` | date | allow null |
-| `date-shipped-by-checker` | date | allow null |
-| `buyer-shipping-number` | string | allow null |
-| `date-received-by-buyer` | date | allow null |
-| `buyer-address` | string | not null |
-| `seller-address` | string | not null |
+| `card_number` | integer | not null, disabled |
+| `card_date` | date | not null, disabled |
+| `card_cvc` | integer | not null, disabled |
+| `buyer_name` | string | not null |
+| `buyer_address` | string | not null |
+| `date_shipped_by_seller` | date | allow null |
+| `seller_tracking_number` | string | allow null |
+| `date_received_by_checker` | date | allow null |
+| `date_shipped_by_checker` | date | allow null |
+| `buyer_tracking_number` | string | allow null |
+| `date_received_by_buyer` | date | allow null |
+| `buyer_address` | string | not null |
+| `seller_address` | string | not null |
 | `notes` | text | allow null |
-| `created-at` | date | not null |
-| `last-updated` | date | not null |
+| `created_at` | date | not null |
+| `last_updated` | date | not null |
 | **Listings** |
 | `id` | integer | not null, unique |
 | `product_id` | integer | not null |
@@ -49,8 +54,8 @@
 | `price` | integer | not null, in cents to avoid float |
 | `type` | string | not null, in: ['bid', 'ask'] |
 | `active` | boolean | not null, default true |
-| `created-at` | date | not null |
-| `last-updated` | date | not null|
+| `created_at` | date | not null |
+| `last_updated` | date | not null|
 | **Portfolio Items** |
 | `id` | integer | not null, unique |
 | `user_id` | integer | not null, indexed |
