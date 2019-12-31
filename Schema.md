@@ -54,6 +54,7 @@
 | `price` | integer | not null |
 | `type` | string | not null, in: ['bid', 'ask'] |
 | `active` | boolean | not null, default true |
+| `sold` | boolean | not null, default false |
 | `created_at` | date | not null |
 | `last_updated` | date | not null|
 | **Portfolio Items** |
