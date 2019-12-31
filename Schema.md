@@ -51,6 +51,12 @@
 | `active` | boolean | not null, default true |
 | `created-at` | date | not null |
 | `last-updated` | date | not null|
+| **Portfolios** |
+| `id` | integer | not null, unique |
+| `user_id` | integer | not null, indexed |
+| `stuff_id` | integer | not null |
+| `stuff_type` | string | not null, in: ['listing', 'product'] |
+| `size` | integer | allow null if type is listing |
 | **Watches** |
 | `id` | integer | not null, unique |
 | `user_id` | integer | not null |
