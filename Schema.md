@@ -24,14 +24,31 @@
 | `seller_id` | integer | not null |
 | `product_id` | integer | not null |
 | `listing_id` | integer | not null, unique |
+| `size` | integer | not null, *10 to avoid float |
 | `date` | date | not null |
 | `refunded?` | boolean | default false |
+| **Orders** |
+| `id` | integer | not null, unique |
+| `sale_id` | integer | not null, unique, indexed |
+| `date-shipped-by-seller` | date | allow null |
+| `seller-shipping-number` | string | allow null |
+| `date-received-by-checker` | date | allow null |
+| `date-shipped-by-checker` | date | allow null |
+| `buyer-shipping-number` | string | allow null |
+| `date-received-by-buyer` | date | allow null |
+| `buyer-address` | string | not null |
+| `seller-address` | string | not null |
+| `notes` | text | allow null |
+| `created-at` | date | not null |
+| `last-updated` | date | not null |
 | **Listings** |
 | `id` | integer | not null, unique |
 | `product_id` | integer | not null |
 | `lister_id` | integer | not null |
+| `size` | integer | not null, *10 to avoid float |
 | `price` | integer | not null, in cents to avoid float |
 | `type` | string | not null, in: ['bid', 'ask'] |
+| `active` | boolean | not null, default true |
 | `created-at` | date | not null |
 | `last-updated` | date | not null|
 | **Watches** |
