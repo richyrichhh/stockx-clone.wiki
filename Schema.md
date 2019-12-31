@@ -51,7 +51,7 @@
 | `active` | boolean | not null, default true |
 | `created-at` | date | not null |
 | `last-updated` | date | not null|
-| **Portfolios** |
+| **Portfolio Items** |
 | `id` | integer | not null, unique |
 | `user_id` | integer | not null, indexed |
 | `stuff_id` | integer | not null |
@@ -62,3 +62,7 @@
 | `user_id` | integer | not null |
 | `product_id` | integer | not null |
 | `(user_id, product_id)` | | indexed, unique |
+| **Portfolio Values** |
+| `id` | integer | not null, unique |
+| `user_id` | integer | not null |
+| `date` | date | not null |
