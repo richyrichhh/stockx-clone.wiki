@@ -16,7 +16,7 @@
 | `description` | string | |
 | `style_id` | string | not null |
 | `colorway` | string | not null |
-| `tags` | string | not null |
+| `retail_price` | integer | not null |
 | `date` | date | not null |
 | **Sales** |
 | `id` | integer | not null, unique |
@@ -50,8 +50,8 @@
 | `id` | integer | not null, unique |
 | `product_id` | integer | not null |
 | `lister_id` | integer | not null |
-| `size` | integer | not null, *10 to avoid float |
-| `price` | integer | not null, in cents to avoid float |
+| `size` | string | not null, `(M/F) #.#` |
+| `price` | integer | not null |
 | `type` | string | not null, in: ['bid', 'ask'] |
 | `active` | boolean | not null, default true |
 | `created_at` | date | not null |
