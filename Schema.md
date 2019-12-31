@@ -3,7 +3,7 @@
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
 | **Users** | 
-| `id` | integer | not null, unique |
+| `id` | integer | not null, unique, primary key |
 | `username` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
 | `e_mail` | email | not null, unique, indexed |
@@ -11,25 +11,25 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 | **Products** |
-| `id` | integer | not null, unique |
+| `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
 | `description` | string | |
-| `style_id` | string | not null |
+| `style_code` | string | not null |
 | `colorway` | string | not null |
 | `retail_price` | integer | not null |
 | `date` | date | not null |
 | **Sales** |
-| `id` | integer | not null, unique |
-| `buyer_id` | integer | not null |
-| `seller_id` | integer | not null |
-| `product_id` | integer | not null |
-| `listing_id` | integer | not null, unique |
-| `size` | integer | not null, *10 to avoid float |
+| `id` | integer | not null, unique, primary key |
+| `buyer_id` | integer | not null, foreign key -> users |
+| `seller_id` | integer | not null foreign key -> users |
+| `product_id` | integer | not null foreign key -> products |
+| `listing_id` | integer | not null, unique, foreign key -> listings |
+| `size` | string | not null, `(M/F) #.#` |
 | `date` | date | not null |
 | `refunded?` | boolean | default false |
 | **Orders** |
-| `id` | integer | not null, unique |
-| `sale_id` | integer | not null, unique, indexed |
+| `id` | integer | not null, unique, primary key |
+| `sale_id` | integer | not null, unique, indexed, foreign_key -> sales |
 | `card_number` | integer | not null, disabled |
 | `card_date` | date | not null, disabled |
 | `card_cvc` | integer | not null, disabled |
@@ -44,31 +44,33 @@
 | `buyer_address` | string | not null |
 | `seller_address` | string | not null |
 | `notes` | text | allow null |
+| `complete` | boolean | not null, default false |
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 | **Listings** |
-| `id` | integer | not null, unique |
-| `product_id` | integer | not null |
-| `lister_id` | integer | not null |
+| `id` | integer | not null, unique, primary key |
+| `product_id` | integer | not null, foreign key -> products |
+| `lister_id` | integer | not null, foreign key -> users |
 | `size` | string | not null, `(M/F) #.#` |
-| `price` | integer | not null |
+| `price` | real | not null |
 | `type` | string | not null, in: ['bid', 'ask'] |
 | `active` | boolean | not null, default true |
 | `sold` | boolean | not null, default false |
 | `created_at` | date | not null |
 | `last_updated` | date | not null|
 | **Portfolio Items** |
-| `id` | integer | not null, unique |
-| `user_id` | integer | not null, indexed |
-| `stuff_id` | integer | not null |
-| `stuff_type` | string | not null, in: ['listing', 'product'] |
-| `size` | integer | allow null if type is listing |
+| `id` | integer | not null, unique, primary key |
+| `user_id` | integer | not null, indexed, foreign key -> users |
+| `stuff_id` | integer | not null, foreign key -> listings or products|
+| `stuff_type` | string | not null, in: ['listing', 'product'], foreign key type |
+| `size` | string | `(M/F) #.#` |
 | **Watches** |
-| `id` | integer | not null, unique |
-| `user_id` | integer | not null |
-| `product_id` | integer | not null |
+| `id` | integer | not null, unique, primary key |
+| `user_id` | integer | not null, foreign key -> users |
+| `product_id` | integer | not null, foreign key -> products |
 | `(user_id, product_id)` | | indexed, unique |
 | **Portfolio Values** |
-| `id` | integer | not null, unique |
-| `user_id` | integer | not null |
+| `id` | integer | not null, unique, primary key |
+| `user_id` | integer | not null, foreign key -> users |
 | `date` | date | not null |
+| `price` | real | not null |
