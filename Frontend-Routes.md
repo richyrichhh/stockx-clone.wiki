@@ -1,6 +1,13 @@
 +`/`
   +`/users/`
-   +`component`
+    +`component`
+
+
+`/`
+`/products/id`
+Top left: past orders component
+top right: listings component
+main: product component
 
 /users 
 
