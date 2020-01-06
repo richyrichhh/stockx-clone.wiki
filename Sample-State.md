@@ -1,21 +1,21 @@
+```js
+{
 
-`{`
-``
-`  entities: {`
-``
-`              products: {},`
-``
-`              listings: {},`
-``
-`              watch-list: {}`
-``
-`            },`
-``
-`  session: {},`
-``
-`  errors: {}`
-``
-`}`
+  entities: {
 
+              products: {},
+
+              listings: {},
+
+              watch-list: {}
+
+            },
+
+  session: {},
+
+  errors: {}
+
+}
+```
 
 WIP
