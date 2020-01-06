@@ -1,3 +1,6 @@
+### `users`
++ `POST /api/users` - route for creating new users
+
 /api/users #create
 
 /api/users/:id #show/update/delete
