@@ -11,7 +11,7 @@
 
             },
 
-  session: {},
+  session: { currentUserId },
 
   errors: {}
 
