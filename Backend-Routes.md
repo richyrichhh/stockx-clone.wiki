@@ -25,7 +25,7 @@
 
 /api/users/portfolio #index/create
 
-/api/users/portfolio/:id #delete
+/api/portfolio/:id #delete
 
 
 /api/users/watches #index/create
@@ -33,4 +33,4 @@
 /api/users/watches/:id #delete
 
 
-portfolio values don't need routes they won't do anything alone
+/api/portfolio/id/values #create/index
