@@ -16,3 +16,10 @@ Clone of popular shoe/clothing exchange StockX. Not sure what the theme will be 
 4. Product Search 3 days
     * Search for products
     * Have them show up
+* User Auth
+    * Log In
+    * Log Out
+    * Create account
+    * Delete account
+* Heroku
+* Production Readme
