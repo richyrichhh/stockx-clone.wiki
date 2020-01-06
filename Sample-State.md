@@ -1,27 +1,22 @@
-***
-{
 
-  entities: {
+`{`
 
-              products: {},
+  `entities: {`
 
-              listings: {},
+              `products: {},`
 
-              watch-list: {},
+              `listings: {},`
 
-              ...
+              `watch-list: {}`
 
-            },
+            `},`
 
 
-  session: {},
+  `session: {},`
 
-  errors: {}
+  `errors: {}`
 
-  ...
-
-}
-***
+`}`
 
 
 WIP
