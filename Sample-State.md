@@ -1,10 +1,15 @@
 ***
 {
-  "auth stuff": {},
+  entities: {
+              products: {},
+              listings: {},
+              watch-list: {},
+              ...
+            },
 
-  "products?": {},
+  session: {},
 
-  "watch-list?": {},
+  errors: {}
 
   ...
 
