@@ -1,3 +1,7 @@
++`/`
+  +`/users/`
+   +`component`
+
 /users 
 
 /users/:id 
