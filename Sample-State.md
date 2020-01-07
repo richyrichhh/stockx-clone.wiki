@@ -3,7 +3,7 @@
 
   entities: {
               currentUser: {
-                            user_id: #,
+                            id: #,
                             username: #,
                             email: #
                            },
