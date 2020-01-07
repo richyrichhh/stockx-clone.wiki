@@ -3,11 +3,17 @@
 
   entities: {
 
-              products: {},
-
-              listings: {},
-
-              watch-list: {}
+              products: {[
+                          {
+                           id:
+                           name:
+                           description:
+                           orders: [{order}, {order}, ...]
+                           listings: [{listing}, {listing}, ...]
+                          }
+                         ]
+                        },
+              watch-list: {[watches for current user]}
 
             },
 
