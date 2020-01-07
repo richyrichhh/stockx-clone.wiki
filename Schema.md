@@ -88,10 +88,11 @@
 | `(user_id, product_id)` | | indexed, unique |
 
 ### **Product Historical Values**
-+ (Might not even use, can pull past prices from sales table)
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
 | `id` | integer | not null, unique, primary key |
 | `product_id` | integer | not null, foreign key -> products |
 | `date` | date | not null |
 | `price` | real | not null |
+
++ (Might not even use, can pull past prices from sales table)
