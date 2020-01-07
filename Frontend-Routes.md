@@ -1,8 +1,9 @@
 ###
-+ `/`
-+   `/users/`
-+     `component`
-
+```javascript
+ /
+  users/
+        User component
+```
 
 `/`
 `/products/id`
