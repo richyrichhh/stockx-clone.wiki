@@ -12,9 +12,9 @@
                           }
                          ]
                         },
-              watch-list: {[watches for current user]},
+              watch-list: {[...current_user.watches]},
               portfolio: {
-                          products: { product-id: [...past-prices] },
+                          products: { product-id: [...past prices] },
                           historical-values: [...values]
                          }
             },
