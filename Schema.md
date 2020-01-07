@@ -20,8 +20,7 @@
 | `date` | date | not null |
 | **Sales** |
 | `id` | integer | not null, unique, primary key |
-| `buyer_id` | integer | not null, foreign key -> users |
-| `seller_id` | integer | not null foreign key -> users |
+| `order_id` | integer | not null, unique, indexed foreign key -> orders |
 | `product_id` | integer | not null foreign key -> products |
 | `listing_id` | integer | not null, unique, foreign key -> listings |
 | `size` | string | not null, `(M/F) #.#` |
@@ -29,7 +28,8 @@
 | `refunded?` | boolean | default false |
 | **Orders** |
 | `id` | integer | not null, unique, primary key |
-| `sale_id` | integer | not null, unique, indexed, foreign_key -> sales |
+| `buyer_id` | integer | not null, unique, foreign_key -> users |
+| `seller_id` | integer | not null, unique, foreign_key -> users |
 | `card_number` | integer | not null, disabled |
 | `card_date` | date | not null, disabled |
 | `card_cvc` | integer | not null, disabled |
