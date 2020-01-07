@@ -10,6 +10,7 @@
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
+
 | **Products** |
 | `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
@@ -18,6 +19,7 @@
 | `colorway` | string | not null |
 | `retail_price` | integer | not null |
 | `date` | date | not null |
+
 | **Sales** |
 | `id` | integer | not null, unique, primary key |
 | `order_id` | integer | not null, unique, indexed foreign key -> orders |
@@ -26,6 +28,7 @@
 | `size` | string | not null, `(M/F) #.#` |
 | `date` | date | not null |
 | `refunded?` | boolean | default false |
+
 | **Orders** |
 | `id` | integer | not null, unique, primary key |
 | `buyer_id` | integer | not null, unique, foreign_key -> users |
@@ -47,6 +50,7 @@
 | `complete` | boolean | not null, default false |
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
+
 | **Listings** |
 | `id` | integer | not null, unique, primary key |
 | `product_id` | integer | not null, foreign key -> products |
@@ -58,16 +62,19 @@
 | `sold` | boolean | not null, default false |
 | `created_at` | date | not null |
 | `last_updated` | date | not null|
+
 | **Portfolio Items** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, indexed, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products|
 | `size` | string | `(M/F) #.#` |
+
 | **Watches** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products |
 | `(user_id, product_id)` | | indexed, unique |
+
 | **Portfolio Values** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
