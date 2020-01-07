@@ -2,6 +2,11 @@
 {
 
   entities: {
+              currentUser: {
+                            user_id: #,
+                            username: #,
+                            email: #
+                           },
               products: {[
                           {
                            id: #,
