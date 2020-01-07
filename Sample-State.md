@@ -2,19 +2,21 @@
 {
 
   entities: {
-
               products: {[
                           {
                            id:
                            name:
                            description:
-                           orders: [{order}, {order}, ...]
-                           listings: [{listing}, {listing}, ...]
+                           orders: [...orders]
+                           listings: [...listings]
                           }
                          ]
                         },
-              watch-list: {[watches for current user]}
-
+              watch-list: {[watches for current user]},
+              portfolio: {
+                          products: { product-id: [...past-prices] },
+                          historical-values: [...values]
+                         }
             },
 
   session: { currentUserId },
