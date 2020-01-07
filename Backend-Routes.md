@@ -1,3 +1,7 @@
+### `session`
++ `POST /api/session` - login route
++ `DELETE /api/session` - logout route
+
 ### `users`
 + `POST /api/users` - route for creating new users
 + `GET /api/users/:id` - route for fetching user profile
