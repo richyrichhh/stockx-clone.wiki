@@ -1,8 +1,7 @@
 # `Database Schema`
-
+### **Users**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Users** | 
 | `id` | integer | not null, unique, primary key |
 | `username` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
@@ -11,20 +10,21 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 
+### **Products**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Products** |
 | `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
 | `description` | string | |
 | `style_code` | string | not null |
 | `colorway` | string | not null |
 | `retail_price` | integer | not null |
+| `image_path` | string | not null |
 | `date` | date | not null |
 
+### **Sales**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Sales** |
 | `id` | integer | not null, unique, primary key |
 | `order_id` | integer | not null, unique, indexed foreign key -> orders |
 | `product_id` | integer | not null foreign key -> products |
@@ -33,9 +33,9 @@
 | `date` | date | not null |
 | `refunded?` | boolean | default false |
 
+### **Orders**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Orders** |
 | `id` | integer | not null, unique, primary key |
 | `buyer_id` | integer | not null, unique, foreign_key -> users |
 | `seller_id` | integer | not null, unique, foreign_key -> users |
@@ -57,9 +57,9 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 
+### **Listings**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Listings** |
 | `id` | integer | not null, unique, primary key |
 | `product_id` | integer | not null, foreign key -> products |
 | `lister_id` | integer | not null, foreign key -> users |
@@ -71,25 +71,25 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null|
 
+### **Portfolio Items**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Portfolio Items** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, indexed, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products|
 | `size` | string | `(M/F) #.#` |
 
+### **Watches**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Watches** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products |
 | `(user_id, product_id)` | | indexed, unique |
 
+### **Portfolio Values**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
-| **Portfolio Values** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
 | `date` | date | not null |
