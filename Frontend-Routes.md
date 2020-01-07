@@ -1,5 +1,18 @@
 + `/`
-  + splash
+  + Splash
++ `/login`
+  + SessionForm
++ `/signup`
+  + SessionForm
++ `/user/:id`
+  + Profile
+  + Watchlist component
++ `/user/:id/edit`
+  + SessionForm
++ `/user/:id/portfolio`
+  + PortfolioIndex
+  + PortfolioIndexItems
+
 
 
 ###
