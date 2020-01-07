@@ -11,7 +11,7 @@
   + Splash
 + `/login`
   + SessionForm
-+ `/signup`
++ `/register`
   + SessionForm
 + `/profile`
   + Profile
