@@ -61,8 +61,7 @@
 | **Portfolio Items** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, indexed, foreign key -> users |
-| `stuff_id` | integer | not null, foreign key -> listings or products|
-| `stuff_type` | string | not null, in: ['listing', 'product'], foreign key type |
+| `product_id` | integer | not null, foreign key -> products|
 | `size` | string | `(M/F) #.#` |
 | **Watches** |
 | `id` | integer | not null, unique, primary key |
