@@ -12,22 +12,22 @@
                            pastSales: [thisProduct.sales.map(sale => sale.price)]
                           }
                         ]},
-              listings: {[
-                          {
-                           id: #,
-                           productId: #,
-                           price: #,
-                           type: in: [bid, ask]
-                          }
-                        ]},
-              orders: {[
-                        {
-                         id: #,
-                         productId: #,
-                         notes: "",
-                         complete: in: [true, false]
-                        }
-                      ]}
+              listings: {
+                         id: {
+                              id: #,
+                              productId: #,
+                              price: #,
+                              type: in: [bid, ask]
+                             }
+                        },
+              orders: {
+                       id: {
+                            id: #,
+                            productId: #,
+                            notes: "",
+                            complete: in: [true, false]
+                           }
+                      }
               watch-list: {[...current_user.watches]},
               portfolio: {
                           products: { product-id: [...past prices] },
