@@ -87,10 +87,10 @@
 | `product_id` | integer | not null, foreign key -> products |
 | `(user_id, product_id)` | | indexed, unique |
 
-### **Portfolio Values**
+### **Product Historical Values**
 | **Column Name** | **Data Type** | **Constraints** |
 |:------------|:---------:|------------:|
 | `id` | integer | not null, unique, primary key |
-| `user_id` | integer | not null, foreign key -> users |
+| `product_id` | integer | not null, foreign key -> products |
 | `date` | date | not null |
 | `price` | real | not null |
