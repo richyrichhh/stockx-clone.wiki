@@ -1,3 +1,12 @@
++ Root
+  + App
+    + Nav Bar
+    + Main
+    + Footer
+    + Ticker?
+  
+
+
 + `/`
   + Splash
 + `/login`
