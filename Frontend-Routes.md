@@ -6,13 +6,27 @@
   + SessionForm
 + `/user/:id`
   + Profile
-  + Watchlist component
+  + WatchIndex
+  + WatchItems
 + `/user/:id/edit`
   + SessionForm
 + `/user/:id/portfolio`
   + PortfolioIndex
   + PortfolioIndexItems
-
+  + ValueIndex
+  + ValueItems
++ `/user/:id/orders`
+  + OrdersIndex
+  + OrdersIndexItems
++ `/products`
+  + ProductsIndex
+  + ProductsIndexItems
++ `/products/:id`
+  + Product
+  + Sales
+  + Listings
++ `/products/:id/create`
+  + ListingForm
 
 
 ###
