@@ -11,6 +11,8 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Products** |
 | `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
@@ -20,6 +22,8 @@
 | `retail_price` | integer | not null |
 | `date` | date | not null |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Sales** |
 | `id` | integer | not null, unique, primary key |
 | `order_id` | integer | not null, unique, indexed foreign key -> orders |
@@ -29,6 +33,8 @@
 | `date` | date | not null |
 | `refunded?` | boolean | default false |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Orders** |
 | `id` | integer | not null, unique, primary key |
 | `buyer_id` | integer | not null, unique, foreign_key -> users |
@@ -51,6 +57,8 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Listings** |
 | `id` | integer | not null, unique, primary key |
 | `product_id` | integer | not null, foreign key -> products |
@@ -63,18 +71,24 @@
 | `created_at` | date | not null |
 | `last_updated` | date | not null|
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Portfolio Items** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, indexed, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products|
 | `size` | string | `(M/F) #.#` |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Watches** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
 | `product_id` | integer | not null, foreign key -> products |
 | `(user_id, product_id)` | | indexed, unique |
 
+| **Column Name** | **Data Type** | **Constraints** |
+|:------------|:---------:|------------:|
 | **Portfolio Values** |
 | `id` | integer | not null, unique, primary key |
 | `user_id` | integer | not null, foreign key -> users |
