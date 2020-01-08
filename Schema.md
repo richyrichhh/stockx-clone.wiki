@@ -15,7 +15,7 @@
 |:------------|:---------:|------------:|
 | `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
-| `description` | string | |
+| `description` | text | |
 | `style_code` | string | not null |
 | `colorway` | string | not null |
 | `retail_price` | integer | not null |
