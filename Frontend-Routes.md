@@ -24,6 +24,16 @@
   + PortfolioIndexItems
   + ValueIndex
   + ValueItems
++ `/profile/listings`
+  + ListingsIndex
++ `/profile/listings/buying`
+  + ListingsIndex
++ `/profile/listings/selling`
+  + ListingsIndex
++ `/profile/listings/create`
+  + ListingForm
++ `/profile/listings/:id/edit`
+  + ListingForm
 + `/orders`
   + OrdersIndex
   + OrdersIndexItems
@@ -34,5 +44,3 @@
   + Product
   + Sales
   + Listings
-+ `/products/:id/create`
-  + ListingForm
