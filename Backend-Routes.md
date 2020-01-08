@@ -35,6 +35,8 @@
 + `GET /api/users/:user_id/portfolio` - route for fetching user's portfolio
 + `POST /api/users/:user_id/portfolio` - route for adding items to user's portfolio
 + `DELETE /api/portfolio/:id` - route for deleting items from user's portfolio
+-------
++ Maybe won't use these:
 + `GET /api/users/:user_id/history` - route for fetching user's past portfolio values
 + `POST /api/users/:user_id/history` - route for adding new price data for user's portfolio
 
