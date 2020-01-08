@@ -16,8 +16,8 @@
 | `id` | integer | not null, unique, primary key |
 | `name` | string | not null, unique, indexed |
 | `description` | text | |
-| `style_code` | string | not null |
-| `colorway` | string | not null |
+| `style_code` | string | //not null |
+| `colorway` | string | //not null |
 | `retail_price` | integer | not null |
 | `img_path` | string | not null |
 | `release_date` | date | not null |
