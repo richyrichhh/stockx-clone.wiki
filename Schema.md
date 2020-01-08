@@ -5,7 +5,7 @@
 | `id` | integer | not null, unique, primary key |
 | `username` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
-| `e_mail` | email | not null, unique, indexed |
+| `email` | email | not null, unique, indexed |
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | date | not null |
 | `last_updated` | date | not null |
@@ -19,8 +19,8 @@
 | `style_code` | string | not null |
 | `colorway` | string | not null |
 | `retail_price` | integer | not null |
-| `image_path` | string | not null |
-| `date` | date | not null |
+| `img_path` | string | not null |
+| `release_date` | date | not null |
 
 ### **Sales**
 | **Column Name** | **Data Type** | **Constraints** |
