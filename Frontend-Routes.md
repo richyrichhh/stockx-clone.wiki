@@ -20,27 +20,28 @@
 + `/profile/edit`
   + SessionForm
 + `/profile/portfolio`
-  + PortfolioIndex
-  + PortfolioIndexItems
-  + ValueIndex
-  + ValueItems
-+ `/profile/listings`
-  + ListingsIndex
-+ `/profile/listings/buying`
-  + ListingsIndex
-+ `/profile/listings/selling`
-  + ListingsIndex
-+ `/profile/listings/create`
-  + ListingForm
-+ `/profile/listings/:id/edit`
-  + ListingForm
+  + PortfolioItemIndex
+  + PortfolioItems
+  + PortfolioGraph
++ `/profile/portfolio/add`
+  + PortfolioForm
++ `/profile/orders`
+  + OrdersIndex
++ `/profile/orders/buying`
+  + OrdersIndex
++ `/profile/orders/selling`
+  + OrdersIndex
++ `/products/:productId/new`
+  + OrderForm
++ `/profile/orders/:id/edit`
+  + OrderForm
 + `/orders`
   + OrdersIndex
   + OrdersIndexItems
 + `/products`
   + ProductsIndex
   + ProductsIndexItems
-+ `/products/:id`
++ `/products/:id/views`
   + Product
   + Sales
-  + Listings
+  + Orders
